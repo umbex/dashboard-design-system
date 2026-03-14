@@ -1,0 +1,30 @@
+{
+  "type": "open-point-list",
+  "title": "Strategic Questions",
+  "items": [
+    {
+      "id": "Q1",
+      "question": "How can we improve revenue growth for Q2 given current market conditions?",
+      "badge": {
+        "type": "watch",
+        "text": "High Priority"
+      }
+    },
+    {
+      "id": "Q2",
+      "question": "What organizational changes would maximize team efficiency?",
+      "badge": {
+        "type": "muted",
+        "text": "In Discussion"
+      }
+    },
+    {
+      "id": "Q3",
+      "question": "Which new client segments should we target in the next fiscal year?",
+      "badge": {
+        "type": "muted",
+        "text": "Planning Phase"
+      }
+    }
+  ]
+}

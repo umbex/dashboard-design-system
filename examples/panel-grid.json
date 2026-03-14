@@ -1,0 +1,60 @@
+{
+  "type": "panel-grid",
+  "columns": "auto-fit",
+  "minWidth": 250,
+  "gap": "md",
+  "panels": [
+    {
+      "type": "panel",
+      "title": "Q1 Priorities",
+      "items": [
+        "Complete budget review",
+        "Finalize team structure",
+        "Launch new initiative"
+      ],
+      "badge": {
+        "type": "good",
+        "text": "On Track"
+      }
+    },
+    {
+      "type": "panel",
+      "title": "Financial Health",
+      "items": [
+        "Revenue: $2.65M (94.6% of target)",
+        "Burn rate: 85% (healthy)",
+        "Reserve: $450K (+10%)"
+      ],
+      "badge": {
+        "type": "good",
+        "text": "Healthy"
+      }
+    },
+    {
+      "type": "panel",
+      "title": "Team Status",
+      "items": [
+        "Total staff: 24",
+        "Open positions: 2",
+        "Avg utilization: 92%"
+      ],
+      "badge": {
+        "type": "watch",
+        "text": "Monitor"
+      }
+    },
+    {
+      "type": "panel",
+      "title": "Upcoming Milestones",
+      "items": [
+        "Q1 Final Report - Mar 31",
+        "Budget Planning - Apr 5",
+        "Team Offsite - Apr 12"
+      ],
+      "badge": {
+        "type": "muted",
+        "text": "Pending"
+      }
+    }
+  ]
+}

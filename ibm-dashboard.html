@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IBM Strategic Dashboard</title>
+  <link rel="stylesheet" href="src/design-tokens.css">
+  <link rel="stylesheet" href="src/layout-system.css">
+</head>
+<body>
+  <div id="app"></div>
+
+  <script src="src/design-system.js"></script>
+  <script>
+    async function loadDashboard() {
+      const container = document.getElementById('app');
+      container.innerHTML = '<div class="shell"><div class="panel"><h3>Loading IBM dashboard...</h3></div></div>';
+
+      try {
+        const response = await fetch('examples/ibm-dashboard.json');
+        if (!response.ok) throw new Error('Cannot load examples/ibm-dashboard.json');
+        const config = await response.json();
+
+        container.innerHTML = '';
+        const rendered = DashboardBuilder.fromJSON(config).render();
+        container.appendChild(rendered);
+      } catch (error) {
+        container.innerHTML = '';
+
+        const shell = document.createElement('div');
+        shell.className = 'shell';
+        const panel = document.createElement('div');
+        panel.className = 'panel';
+
+        const title = document.createElement('h3');
+        title.textContent = 'Failed to load IBM dashboard';
+        panel.appendChild(title);
+
+        const detail = document.createElement('p');
+        detail.textContent = error.message;
+        panel.appendChild(detail);
+
+        shell.appendChild(panel);
+        container.appendChild(shell);
+      }
+    }
+
+    loadDashboard();
+  </script>
+</body>
+</html>

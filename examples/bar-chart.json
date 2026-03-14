@@ -1,0 +1,23 @@
+{
+  "type": "bar-chart",
+  "title": "Coverage Status by Type",
+  "bars": [
+    {
+      "label": "Locked",
+      "value": 97,
+      "type": "locked"
+    },
+    {
+      "label": "Weighted",
+      "value": 100.8,
+      "type": "weighted"
+    },
+    {
+      "label": "Visible",
+      "value": 109.5,
+      "type": "visible"
+    }
+  ],
+  "showLabels": true,
+  "showValues": true
+}

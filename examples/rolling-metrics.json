@@ -1,0 +1,208 @@
+{
+  "type": "rolling-metrics",
+  "title": "Rolling Budget Window",
+  "rule": "Always review the current month, the prior three months when available, and the next three months. As months get closer, coverage must move from visible to weighted to locked.",
+  "observation": "Observation month 2026-03",
+  "summaryCards": [
+    {
+      "label": "Closed months coverage",
+      "value": "99.3%",
+      "detail": "Jan-Feb converted EUR 1.659m vs target EUR 1.671m",
+      "badge": {
+        "type": "watch",
+        "text": "watch"
+      }
+    },
+    {
+      "label": "March weighted coverage",
+      "value": "100.8%",
+      "detail": "Weighted pipeline is just above March target, but converted revenue is still short.",
+      "badge": {
+        "type": "good",
+        "text": "good"
+      }
+    },
+    {
+      "label": "Next 3 months weighted coverage",
+      "value": "86.9%",
+      "detail": "Apr-Jun weighted pipeline is below target and needs conversion work.",
+      "badge": {
+        "type": "watch",
+        "text": "watch"
+      }
+    },
+    {
+      "label": "Next 3 months visible coverage",
+      "value": "125.3%",
+      "detail": "Coverage exists on paper, but too much still sits in visible rather than weighted form.",
+      "badge": {
+        "type": "good",
+        "text": "good"
+      }
+    }
+  ],
+  "months": [
+    {
+      "name": "Jan",
+      "state": "past",
+      "target": "Target EUR 802k",
+      "bars": [
+        {
+          "label": "Locked",
+          "type": "locked",
+          "value": 100.8
+        },
+        {
+          "label": "Weighted",
+          "type": "weighted",
+          "value": 100.8
+        },
+        {
+          "label": "Visible",
+          "type": "visible",
+          "value": 101.1
+        }
+      ],
+      "note": "Closed slightly above target.",
+      "badge": {
+        "type": "muted",
+        "text": "past"
+      }
+    },
+    {
+      "name": "Feb",
+      "state": "past",
+      "target": "Target EUR 869k",
+      "bars": [
+        {
+          "label": "Locked",
+          "type": "locked",
+          "value": 97.9
+        },
+        {
+          "label": "Weighted",
+          "type": "weighted",
+          "value": 97.9
+        },
+        {
+          "label": "Visible",
+          "type": "visible",
+          "value": 98.2
+        }
+      ],
+      "note": "Closed below target and carried pressure into March.",
+      "badge": {
+        "type": "muted",
+        "text": "past"
+      }
+    },
+    {
+      "name": "Mar",
+      "state": "current",
+      "target": "Target EUR 951k",
+      "bars": [
+        {
+          "label": "Locked",
+          "type": "locked",
+          "value": 97.0
+        },
+        {
+          "label": "Weighted",
+          "type": "weighted",
+          "value": 100.8
+        },
+        {
+          "label": "Visible",
+          "type": "visible",
+          "value": 109.5
+        }
+      ],
+      "note": "Recoverable month, but conversion work needs active steering.",
+      "badge": {
+        "type": "watch",
+        "text": "current"
+      }
+    },
+    {
+      "name": "Apr",
+      "state": "future",
+      "target": "Target EUR 781k",
+      "bars": [
+        {
+          "label": "Locked",
+          "type": "locked",
+          "value": 102.5
+        },
+        {
+          "label": "Weighted",
+          "type": "weighted",
+          "value": 112.7
+        },
+        {
+          "label": "Visible",
+          "type": "visible",
+          "value": 141.3
+        }
+      ],
+      "note": "Coverage is healthy on paper; keep moving it toward weighted certainty.",
+      "badge": {
+        "type": "muted",
+        "text": "future"
+      }
+    },
+    {
+      "name": "May",
+      "state": "future",
+      "target": "Target EUR 820k",
+      "bars": [
+        {
+          "label": "Locked",
+          "type": "locked",
+          "value": 63.3
+        },
+        {
+          "label": "Weighted",
+          "type": "weighted",
+          "value": 78.0
+        },
+        {
+          "label": "Visible",
+          "type": "visible",
+          "value": 115.7
+        }
+      ],
+      "note": "This is the weakest near-term month and needs pipeline strengthening.",
+      "badge": {
+        "type": "muted",
+        "text": "future"
+      }
+    },
+    {
+      "name": "Jun",
+      "state": "future",
+      "target": "Target EUR 725k",
+      "bars": [
+        {
+          "label": "Locked",
+          "type": "locked",
+          "value": 55.0
+        },
+        {
+          "label": "Weighted",
+          "type": "weighted",
+          "value": 69.3
+        },
+        {
+          "label": "Visible",
+          "type": "visible",
+          "value": 118.8
+        }
+      ],
+      "note": "Visible coverage exists, but too little is weighted or locked.",
+      "badge": {
+        "type": "muted",
+        "text": "future"
+      }
+    }
+  ]
+}

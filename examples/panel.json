@@ -1,0 +1,14 @@
+{
+  "type": "panel",
+  "title": "Key Deliverables",
+  "items": [
+    "Complete brand guidelines",
+    "Finalize messaging framework",
+    "Approve campaign timeline"
+  ],
+  "badge": {
+    "text": "On Track",
+    "type": "good"
+  },
+  "fullwidth": false
+}

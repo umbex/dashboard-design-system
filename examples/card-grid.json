@@ -1,0 +1,67 @@
+{
+  "type": "card-grid",
+  "columns": 3,
+  "gap": "sm",
+  "cards": [
+    {
+      "type": "metadata-block",
+      "label": "Revenue",
+      "content": "$2.65M",
+      "icon": "dollar",
+      "badge": {
+        "type": "watch",
+        "text": "94.6%"
+      }
+    },
+    {
+      "type": "metadata-block",
+      "label": "Budget",
+      "content": "$2.45M",
+      "icon": "chart",
+      "badge": {
+        "type": "good",
+        "text": "On Budget"
+      }
+    },
+    {
+      "type": "metadata-block",
+      "label": "Team Size",
+      "content": 24,
+      "icon": "people",
+      "badge": {
+        "type": "good",
+        "text": "Full"
+      }
+    },
+    {
+      "type": "metadata-block",
+      "label": "Projects",
+      "content": 12,
+      "icon": "projects",
+      "badge": {
+        "type": "good",
+        "text": "Active"
+      }
+    },
+    {
+      "type": "metadata-block",
+      "label": "Client Retention",
+      "content": "94.2%",
+      "icon": "check",
+      "badge": {
+        "type": "good",
+        "text": "Excellent"
+      }
+    },
+    {
+      "type": "metadata-block",
+      "label": "Utilization",
+      "content": "92%",
+      "icon": "gauge",
+      "badge": {
+        "type": "good",
+        "text": "Healthy"
+      }
+    }
+  ]
+}

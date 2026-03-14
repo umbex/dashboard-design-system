@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Source Links Component",
+  "description": "List of reference links with labels and descriptions",
+  "type": "object",
+  "properties": {
+    "type": { "const": "source-links" },
+    "title": {
+      "type": "string",
+      "description": "Links section title"
+    },
+    "links": {
+      "type": "array",
+      "description": "Array of source links",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": { "type": "string" },
+          "path": { "type": "string" },
+          "description": { "type": "string" }
+        },
+        "required": ["label", "path"]
+      }
+    }
+  },
+  "required": ["type", "links"]
+}

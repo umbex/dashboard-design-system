@@ -1,0 +1,394 @@
+{
+  "meta": {
+    "theme": "dark",
+    "locale": "en",
+    "responsive": true,
+    "generated": "2026-03-14"
+  },
+  "components": [
+    {
+      "type": "hero-section",
+      "eyebrow": {
+        "label": "IBM Strategic Dashboard",
+        "href": "/"
+      },
+      "title": "IBM Financial and Commercial Operating View",
+      "subtitle": "Built from publicly available updates through Q4 2025, with synthetic but realistic operating assumptions for 2026 execution.",
+      "quote": "AI adoption is accelerating, but value capture depends on conversion discipline from visible demand to weighted and locked outcomes.",
+      "reflection": "As of March 14, 2026: verified facts + modeled assumptions clearly marked in section notes.",
+      "stats": [
+        { "value": "$67.5B", "label": "FY2025 revenue" },
+        { "value": "$14.7B", "label": "FY2025 free cash flow" },
+        { "value": "$12.5B+", "label": "genAI book" },
+        { "value": "+12%", "label": "Q4 revenue YoY" }
+      ],
+      "configNavigation": [
+        { "label": "Settings", "href": "#settings" },
+        { "label": "Dark/Light", "href": "#theme-toggle" }
+      ],
+      "navigation": [
+        { "label": "Overview", "href": "#overview", "current": true },
+        { "label": "Financial", "href": "#financial" },
+        { "label": "Commercial", "href": "#commercial" },
+        { "label": "Product", "href": "#product" }
+      ],
+      "modules": [
+        {
+          "title": "Latest Verified Signals",
+          "items": [
+            { "id": "S1", "text": "Q4 2025 revenue $19.7B (+12% YoY), software +14%, infrastructure +21%." },
+            { "id": "S2", "text": "IBM guided 2026 constant-currency revenue growth above 5% and about +$1B FCF." },
+            { "id": "S3", "text": "Software strength driven by Automation, Data and Hybrid Cloud portfolio momentum." }
+          ]
+        },
+        {
+          "title": "Operating Questions",
+          "items": [
+            { "id": "Q1", "text": "How much of consulting pipeline is tied to production AI modernization vs pilots?" },
+            { "id": "Q2", "text": "Where does post-mainframe-cycle infrastructure demand normalize in H2 2026?" },
+            { "id": "Q3", "text": "Can HashiCorp integration accelerate enterprise multi-cloud attach rates by Q3?" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "review-timeline",
+      "eyebrow": "Execution Calendar",
+      "title": "Next 5 Weeks: Financial and Commercial Cadence",
+      "dateRange": {
+        "start": "2026-03-15",
+        "end": "2026-04-18"
+      },
+      "scale": {
+        "months": [
+          { "label": "Mar 2026", "width": 48.57 },
+          { "label": "Apr 2026", "width": 51.43 }
+        ],
+        "weeks": [
+          { "label": "15-21 Mar", "width": 20 },
+          { "label": "22-28 Mar", "width": 20 },
+          { "label": "29 Mar-4 Apr", "width": 20 },
+          { "label": "5-11 Apr", "width": 20 },
+          { "label": "12-18 Apr", "width": 20 }
+        ]
+      },
+      "items": [
+        {
+          "title": "Q1 software bookings checkpoint",
+          "category": "Financial",
+          "date": "2026-03-19",
+          "position": 11.43,
+          "weekGrids": [20, 20, 20, 20, 20]
+        },
+        {
+          "title": "Top 25 consulting AI deals conversion review",
+          "category": "Commercial",
+          "date": "2026-03-25",
+          "position": 28.57,
+          "weekGrids": [20, 20, 20, 20, 20]
+        },
+        {
+          "title": "Infrastructure backlog and IBM Z run-rate calibration",
+          "category": "Product",
+          "date": "2026-03-31",
+          "position": 45.71,
+          "weekGrids": [20, 20, 20, 20, 20]
+        },
+        {
+          "title": "Hybrid cloud attach-rate steering committee",
+          "category": "Commercial",
+          "date": "2026-04-08",
+          "position": 68.57,
+          "weekGrids": [20, 20, 20, 20, 20]
+        },
+        {
+          "title": "Q2 guidance confidence gate",
+          "category": "Financial",
+          "date": "2026-04-16",
+          "position": 91.43,
+          "weekGrids": [20, 20, 20, 20, 20]
+        }
+      ]
+    },
+    {
+      "type": "domain-card",
+      "eyebrow": "financial",
+      "title": "Financial Performance and Cash Discipline",
+      "headline": "Verified: 2025 closed with stronger growth and cash generation; modeled: 2026 monthly profile reflects seasonal software strength and moderated infrastructure comps.",
+      "status": "active",
+      "updated": "2026-03-14",
+      "content": [
+        {
+          "type": "rolling-metrics",
+          "title": "Rolling Revenue and Cash Window",
+          "rule": "Review current quarter plus previous two and next three windows. Focus on conversion quality, not just pipeline volume.",
+          "observation": "Observation month 2026-03",
+          "summaryCards": [
+            {
+              "label": "FY2025 Revenue Growth",
+              "value": "+8%",
+              "detail": "Revenue reached $67.5B with broad-based expansion.",
+              "badge": { "type": "good", "text": "verified" }
+            },
+            {
+              "label": "FY2025 Free Cash Flow",
+              "value": "$14.7B",
+              "detail": "Free cash flow up year-over-year with disciplined margin execution.",
+              "badge": { "type": "good", "text": "verified" }
+            },
+            {
+              "label": "2026 Revenue Outlook",
+              "value": ">5% cc",
+              "detail": "Management guidance indicates sustained growth momentum.",
+              "badge": { "type": "watch", "text": "track" }
+            },
+            {
+              "label": "Modeled Q2 Conversion Risk",
+              "value": "Medium",
+              "detail": "Assumption-based risk: services conversion speed may lag software bookings.",
+              "badge": { "type": "watch", "text": "modeled" }
+            }
+          ],
+          "months": [
+            {
+              "name": "Jan",
+              "state": "past",
+              "target": "Revenue index target 100",
+              "bars": [
+                { "label": "Locked", "type": "locked", "value": 101.0 },
+                { "label": "Weighted", "type": "weighted", "value": 103.0 },
+                { "label": "Visible", "type": "visible", "value": 108.0 }
+              ],
+              "note": "Post-earnings demand remained resilient.",
+              "badge": { "type": "muted", "text": "past" }
+            },
+            {
+              "name": "Feb",
+              "state": "past",
+              "target": "Revenue index target 100",
+              "bars": [
+                { "label": "Locked", "type": "locked", "value": 99.0 },
+                { "label": "Weighted", "type": "weighted", "value": 101.0 },
+                { "label": "Visible", "type": "visible", "value": 106.0 }
+              ],
+              "note": "Slight conversion softness in large consulting deals.",
+              "badge": { "type": "muted", "text": "past" }
+            },
+            {
+              "name": "Mar",
+              "state": "current",
+              "target": "Revenue index target 100",
+              "bars": [
+                { "label": "Locked", "type": "locked", "value": 97.0 },
+                { "label": "Weighted", "type": "weighted", "value": 104.0 },
+                { "label": "Visible", "type": "visible", "value": 116.0 }
+              ],
+              "note": "Healthy top-funnel coverage; execution focus on weighted-to-locked shift.",
+              "badge": { "type": "watch", "text": "current" }
+            },
+            {
+              "name": "Apr",
+              "state": "future",
+              "target": "Revenue index target 100",
+              "bars": [
+                { "label": "Locked", "type": "locked", "value": 92.0 },
+                { "label": "Weighted", "type": "weighted", "value": 106.0 },
+                { "label": "Visible", "type": "visible", "value": 123.0 }
+              ],
+              "note": "Modeled scenario assumes stronger software close in final two weeks.",
+              "badge": { "type": "muted", "text": "future" }
+            },
+            {
+              "name": "May",
+              "state": "future",
+              "target": "Revenue index target 100",
+              "bars": [
+                { "label": "Locked", "type": "locked", "value": 78.0 },
+                { "label": "Weighted", "type": "weighted", "value": 94.0 },
+                { "label": "Visible", "type": "visible", "value": 118.0 }
+              ],
+              "note": "Modeled risk pocket tied to enterprise decision-cycle slippage.",
+              "badge": { "type": "muted", "text": "future" }
+            },
+            {
+              "name": "Jun",
+              "state": "future",
+              "target": "Revenue index target 100",
+              "bars": [
+                { "label": "Locked", "type": "locked", "value": 74.0 },
+                { "label": "Weighted", "type": "weighted", "value": 91.0 },
+                { "label": "Visible", "type": "visible", "value": 120.0 }
+              ],
+              "note": "Modeled recovery requires earlier lock-in on top-20 accounts.",
+              "badge": { "type": "muted", "text": "future" }
+            }
+          ]
+        },
+        {
+          "type": "panel-grid",
+          "columns": "2col",
+          "gap": "md",
+          "panels": [
+            {
+              "type": "panel",
+              "title": "What Is Verified",
+              "badge": { "type": "good", "text": "fact" },
+              "items": [
+                "Q4 2025 revenue: $19.7B (+12% YoY).",
+                "Q4 2025 software revenue: +14%; infrastructure: +21%.",
+                "FY2025 free cash flow: $14.7B."
+              ]
+            },
+            {
+              "type": "panel",
+              "title": "What Is Modeled",
+              "badge": { "type": "watch", "text": "assumption" },
+              "items": [
+                "Monthly revenue conversion profile for Mar-Jun 2026.",
+                "Deal-cycle risk scoring by quarter.",
+                "Weighted-to-locked transition speed assumptions."
+              ]
+            }
+          ]
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "IBM Q4 2025 Results",
+          "href": "https://newsroom.ibm.com/2026-01-28-IBM-RELEASES-FOURTH-QUARTER-RESULTS"
+        },
+        {
+          "label": "IBM 4Q25 Earnings Hub",
+          "href": "https://www.ibm.com/investor/events/earnings-4q25"
+        }
+      ]
+    },
+    {
+      "type": "domain-card",
+      "eyebrow": "commercial",
+      "title": "Commercial Momentum and Pipeline Quality",
+      "headline": "Commercial narrative: AI demand is strong, but enterprise conversion cadence and deal quality remain the key differentiators.",
+      "status": "active",
+      "updated": "2026-03-14",
+      "content": [
+        {
+          "type": "priority-list",
+          "title": "Commercial Priorities (Next 30 Days)",
+          "showDates": true,
+          "showBadges": true,
+          "items": [
+            {
+              "title": "Close top software expansion renewals",
+              "description": "Focus on high-margin automation and data deals with existing global accounts.",
+              "badge": { "type": "watch", "text": "at-risk" },
+              "dueDate": "2026-03-28"
+            },
+            {
+              "title": "Improve AI consulting conversion ratio",
+              "description": "Move pilots into production contracts with clear ROI and delivery milestones.",
+              "badge": { "type": "watch", "text": "critical" },
+              "dueDate": "2026-04-04"
+            },
+            {
+              "title": "Cross-sell cloud automation stack",
+              "description": "Attach HashiCorp-aligned automation patterns in top hybrid-cloud engagements.",
+              "badge": { "type": "good", "text": "on-track" },
+              "dueDate": "2026-04-10"
+            }
+          ]
+        },
+        {
+          "type": "open-point-list",
+          "title": "Commercial Open Points",
+          "items": [
+            {
+              "id": "Q1",
+              "question": "Which accounts have high visible demand but low probability due to procurement bottlenecks?",
+              "badge": { "type": "watch", "text": "open" }
+            },
+            {
+              "id": "Q2",
+              "question": "Where can consulting package AI modernization into fixed-scope, faster-closing offers?",
+              "badge": { "type": "good", "text": "actionable" }
+            },
+            {
+              "id": "Q3",
+              "question": "How quickly can channel partners scale co-sell coverage in North America and EMEA?",
+              "badge": { "type": "muted", "text": "monitor" }
+            }
+          ]
+        },
+        {
+          "type": "metrics-table",
+          "title": "Modeled Commercial KPIs (Q2 2026 Planning)",
+          "headers": ["KPI", "Current", "Target", "Status"],
+          "rows": [
+            ["AI consulting proposal-to-close", "18%", "24%", { "type": "badge", "badgeType": "watch", "text": "gap" }],
+            ["Software expansion attach rate", "41%", "47%", { "type": "badge", "badgeType": "good", "text": "near" }],
+            ["Weighted pipeline coverage (next 90d)", "92%", "105%", { "type": "badge", "badgeType": "watch", "text": "low" }],
+            ["Top-50 account executive forecast accuracy", "86%", "92%", { "type": "badge", "badgeType": "muted", "text": "improving" }]
+          ]
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "IBM AI and Infrastructure Update (Oct 2025)",
+          "href": "https://newsroom.ibm.com/2025-10-07-ibm-unveils-new-software-product-and-intelligent-infrastructure-capabilities-to-help-enterprises-operationalize-ai"
+        },
+        {
+          "label": "IBM and HashiCorp CoE (LATAM, Jan 2026)",
+          "href": "https://latam.newsroom.ibm.com/IBM-y-HashiCorp-lanzan-un-Centro-de-Excelencia-en-Brasil-para-acelerar-la-innovacion-en-multiples-nubes-2026-01-15"
+        }
+      ]
+    },
+    {
+      "type": "source-links",
+      "title": "Primary Sources",
+      "links": [
+        {
+          "label": "IBM Releases Fourth-Quarter 2025 Results (Jan 28, 2026)",
+          "href": "https://newsroom.ibm.com/2026-01-28-IBM-RELEASES-FOURTH-QUARTER-RESULTS"
+        },
+        {
+          "label": "IBM Investor: 4Q25 Earnings Announcement",
+          "href": "https://www.ibm.com/investor/events/earnings-4q25"
+        },
+        {
+          "label": "IBM Annual Report 2025",
+          "href": "https://www.ibm.com/investor/services/annual-report"
+        },
+        {
+          "label": "IBM AI Operationalization Announcement (Oct 7, 2025)",
+          "href": "https://newsroom.ibm.com/2025-10-07-ibm-unveils-new-software-product-and-intelligent-infrastructure-capabilities-to-help-enterprises-operationalize-ai"
+        },
+        {
+          "label": "IBM to Acquire HashiCorp (Apr 24, 2024)",
+          "href": "https://newsroom.ibm.com/2024-04-24-IBM-to-Acquire-HashiCorp-Inc-Creating-a-Comprehensive-End-to-End-Hybrid-Cloud-Platform"
+        }
+      ]
+    },
+    {
+      "type": "prompt-section",
+      "title": "IBM Analysis Agent",
+      "endpoint": "/api/prompt/ibm",
+      "method": "POST",
+      "placeholder": "Ask for scenario analysis, variance explanation, or action plan using this dashboard context...",
+      "submitLabel": "Ask UmbexClaw",
+      "maxFiles": 10,
+      "accept": ".pdf,.md,.txt,.csv,.json,.png,.jpg,.jpeg",
+      "allowFiles": true,
+      "includeSelectionContext": true,
+      "responseMode": "json",
+      "extraFields": {
+        "company": "IBM",
+        "dashboard": "strategic"
+      },
+      "overlay": {
+        "enabled": true,
+        "trigger": "both",
+        "hotkey": "Alt+K",
+        "title": "UmbexClaw Contextual Prompt"
+      }
+    }
+  ]
+}

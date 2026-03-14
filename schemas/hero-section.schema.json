@@ -1,0 +1,59 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Hero Section Component",
+  "description": "Main dashboard header with title, quote, stats, and navigation",
+  "type": "object",
+  "properties": {
+    "type": { "const": "hero-section" },
+    "eyebrow": {
+      "type": "string",
+      "description": "Small label above title"
+    },
+    "title": {
+      "type": "string",
+      "description": "Main heading"
+    },
+    "subtitle": {
+      "type": "string",
+      "description": "Supporting text below title"
+    },
+    "quote": {
+      "type": "string",
+      "description": "Large quote/emphasis"
+    },
+    "reflection": {
+      "type": "string",
+      "description": "Small reflection/guidance text"
+    },
+    "stats": {
+      "type": "array",
+      "description": "Array of stat cards (value, label pairs)",
+      "items": {
+        "type": "object",
+        "properties": {
+          "value": { "type": ["string", "number"] },
+          "label": { "type": "string" }
+        },
+        "required": ["value", "label"]
+      }
+    },
+    "modules": {
+      "type": "array",
+      "description": "Hero module containers",
+      "items": { "type": "object" }
+    },
+    "navigation": {
+      "type": "array",
+      "description": "Navigation links",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": { "type": "string" },
+          "href": { "type": "string" }
+        },
+        "required": ["label"]
+      }
+    }
+  },
+  "required": ["type", "title"]
+}

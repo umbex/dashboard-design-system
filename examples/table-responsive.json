@@ -1,0 +1,49 @@
+{
+  "type": "table-responsive",
+  "title": "Team Resource Allocation",
+  "headers": [
+    "Team Member",
+    "Role",
+    "Utilization",
+    "Projects",
+    "Status"
+  ],
+  "rows": [
+    [
+      "Sarah Chen",
+      "Managing Director",
+      "95%",
+      "Agency Management",
+      "On Track"
+    ],
+    [
+      "Marcus Rodriguez",
+      "Finance Lead",
+      "88%",
+      "Budget Review, Q2 Planning",
+      "On Track"
+    ],
+    [
+      "Jennifer Walsh",
+      "Operations Manager",
+      "90%",
+      "Team Structure, Process Optimization",
+      "On Track"
+    ],
+    [
+      "David Kim",
+      "Senior Strategist",
+      "85%",
+      "3 Active Projects",
+      "On Track"
+    ],
+    [
+      "Rebecca Torres",
+      "Project Manager",
+      "92%",
+      "4 Active Projects",
+      "Watch"
+    ]
+  ],
+  "responsive": true
+}

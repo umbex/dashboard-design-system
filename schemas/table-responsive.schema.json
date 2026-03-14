@@ -1,0 +1,31 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Responsive Table Component",
+  "description": "Responsive table with data-label attributes for mobile support",
+  "type": "object",
+  "properties": {
+    "type": { "const": "table-responsive" },
+    "title": {
+      "type": "string",
+      "description": "Table title"
+    },
+    "headers": {
+      "type": "array",
+      "description": "Table column headers",
+      "items": { "type": "string" }
+    },
+    "rows": {
+      "type": "array",
+      "description": "Table rows with data",
+      "items": {
+        "type": "array",
+        "items": { "type": ["string", "number"] }
+      }
+    },
+    "responsive": {
+      "type": "boolean",
+      "description": "Enable responsive behavior"
+    }
+  },
+  "required": ["type", "headers", "rows"]
+}

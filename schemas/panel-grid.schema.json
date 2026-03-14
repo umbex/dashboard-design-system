@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Panel Grid Component",
+  "description": "Grid layout for organizing multiple panels",
+  "type": "object",
+  "properties": {
+    "type": { "const": "panel-grid" },
+    "columns": {
+      "enum": ["auto-fit", "2col", "3col"],
+      "description": "Grid column layout"
+    },
+    "minWidth": {
+      "type": "number",
+      "description": "Minimum column width in pixels"
+    },
+    "panels": {
+      "type": "array",
+      "description": "Array of panel configurations",
+      "items": { "type": "object" }
+    },
+    "gap": {
+      "enum": ["xs", "sm", "md", "lg"],
+      "description": "Space between panels"
+    }
+  },
+  "required": ["type", "panels"]
+}

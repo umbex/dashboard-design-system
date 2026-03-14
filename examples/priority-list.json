@@ -1,0 +1,35 @@
+{
+  "type": "priority-list",
+  "title": "Critical Priorities",
+  "items": [
+    {
+      "title": "Budget Review Meeting",
+      "description": "Present Q1 spending analysis to stakeholders",
+      "badge": {
+        "type": "watch",
+        "text": "Due Soon"
+      },
+      "dueDate": "2026-03-16"
+    },
+    {
+      "title": "Finalize Team Structure",
+      "description": "Coordinate with HR on new assignments",
+      "badge": {
+        "type": "good",
+        "text": "In Progress"
+      },
+      "dueDate": "2026-03-20"
+    },
+    {
+      "title": "Timeline Adjustment",
+      "description": "Update project schedule for Q2 initiatives",
+      "badge": {
+        "type": "muted",
+        "text": "Pending"
+      },
+      "dueDate": "2026-03-25"
+    }
+  ],
+  "showDates": true,
+  "showBadges": true
+}

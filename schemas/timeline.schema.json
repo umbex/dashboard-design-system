@@ -1,0 +1,46 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Timeline Component",
+  "description": "Timeline with events, dates, and position tracking",
+  "type": "object",
+  "properties": {
+    "type": { "const": "timeline" },
+    "title": {
+      "type": "string",
+      "description": "Timeline title"
+    },
+    "events": {
+      "type": "array",
+      "description": "Array of timeline events",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string" },
+          "category": { "type": "string" },
+          "date": { "type": "string", "format": "date" },
+          "position": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100,
+            "description": "Event position on timeline (0-100)"
+          },
+          "track": { "type": "boolean" }
+        },
+        "required": ["title", "date"]
+      }
+    },
+    "dateRange": {
+      "type": "object",
+      "description": "Date range for timeline",
+      "properties": {
+        "start": { "type": "string", "format": "date" },
+        "end": { "type": "string", "format": "date" }
+      }
+    },
+    "showScale": {
+      "type": "boolean",
+      "description": "Display timeline scale/ruler"
+    }
+  },
+  "required": ["type", "title", "events"]
+}

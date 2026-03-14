@@ -1,0 +1,158 @@
+/* ================================================================
+   DESIGN SYSTEM - DESIGN TOKENS
+
+   Color palette, typography, spacing, and shadows.
+   Supports light/dark mode via [data-theme] attribute.
+
+   Usage:
+     <body data-theme="dark"> ... </body>
+     <body data-theme="light"> ... </body>
+   ================================================================ */
+
+/* ----- COLOR PALETTE ----- */
+:root {
+  /* Dark Theme (Default) */
+  --bg: #0b0d10;
+  --bg-soft: #12161b;
+  --paper: #151a20;
+  --paper-2: #1a2027;
+  --ink: #f3f5f7;
+  --muted: #98a2ad;
+  --line: #262d36;
+  --accent: #7dd3c7;
+  --good: #3ecf8e;
+  --watch: #f0b35a;
+  --bad: #ff7b72;
+  --muted-badge: #6b7682;
+  --shadow: rgba(0, 0, 0, 0.28);
+}
+
+/* Light Theme */
+[data-theme="light"] {
+  --bg: #f4f6f9;
+  --bg-soft: #edf1f5;
+  --paper: #f0f2f5;
+  --paper-2: #e8ecf1;
+  --ink: #0b0d10;
+  --muted: #44515d;
+  --line: #d8dce2;
+  --accent: #3eb8aa;
+  --good: #2ba876;
+  --watch: #e8a940;
+  --bad: #d84c3c;
+  --muted-badge: #a5acb5;
+  --shadow: rgba(0, 0, 0, 0.08);
+}
+
+/* Dark Theme Explicit */
+[data-theme="dark"] {
+  --bg: #0b0d10;
+  --bg-soft: #12161b;
+  --paper: #151a20;
+  --paper-2: #1a2027;
+  --ink: #f3f5f7;
+  --muted: #98a2ad;
+  --line: #262d36;
+  --accent: #7dd3c7;
+  --good: #3ecf8e;
+  --watch: #f0b35a;
+  --bad: #ff7b72;
+  --muted-badge: #6b7682;
+  --shadow: rgba(0, 0, 0, 0.28);
+}
+
+/* ----- TYPOGRAPHY ----- */
+:root {
+  --font-family-base: "SF Pro Display", "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-family-mono: "SFMono-Regular", Consolas, monospace;
+
+  /* Font Sizes */
+  --font-size-xs: 12px;
+  --font-size-sm: 13px;
+  --font-size-base: 14px;
+  --font-size-md: 15px;
+  --font-size-lg: 18px;
+  --font-size-xl: 24px;
+  --font-size-2xl: 32px;
+
+  /* Line Heights */
+  --line-height-tight: 1.3;
+  --line-height-normal: 1.45;
+  --line-height-relaxed: 1.55;
+  --line-height-loose: 1.85;
+
+  /* Font Weights */
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+}
+
+/* ----- SPACING ----- */
+:root {
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 20px;
+  --space-2xl: 28px;
+  --space-3xl: 32px;
+  --space-4xl: 48px;
+  --space-5xl: 72px;
+
+  /* Gaps */
+  --gap-xs: 4px;
+  --gap-sm: 8px;
+  --gap-md: 12px;
+  --gap-lg: 16px;
+  --gap-xl: 20px;
+}
+
+/* ----- BORDER RADIUS ----- */
+:root {
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 18px;
+  --radius-2xl: 24px;
+  --radius-full: 999px;
+}
+
+/* ----- SHADOWS ----- */
+:root {
+  --shadow-sm: 0 2px 8px var(--shadow);
+  --shadow-md: 0 4px 12px var(--shadow);
+  --shadow-lg: 0 8px 24px var(--shadow);
+  --shadow-xl: 0 18px 50px var(--shadow);
+  --shadow-none: none;
+}
+
+/* ----- TRANSITIONS & ANIMATIONS ----- */
+:root {
+  --transition-fast: 120ms ease;
+  --transition-base: 200ms ease;
+  --transition-slow: 300ms ease;
+  --transition-slower: 500ms ease;
+}
+
+/* ----- Z-INDEX SCALE ----- */
+:root {
+  --z-base: 0;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-fixed: 300;
+  --z-modal-backdrop: 400;
+  --z-modal: 500;
+  --z-tooltip: 600;
+  --z-notification: 700;
+}
+
+/* ----- BREAKPOINTS (Referenced in media queries) ----- */
+:root {
+  --breakpoint-xs: 320px;
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 720px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1440px;
+  --breakpoint-2xl: 1920px;
+}

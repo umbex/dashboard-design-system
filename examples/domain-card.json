@@ -1,0 +1,53 @@
+{
+  "type": "domain-card",
+  "eyebrow": "STRATEGIC DOMAIN",
+  "title": "Agency Management",
+  "headline": "Comprehensive oversight and operational excellence",
+  "status": "active",
+  "updated": "2026-03-14",
+  "content": [
+    {
+      "type": "panel",
+      "title": "Key Responsibilities",
+      "items": [
+        "Strategic planning and quarterly reviews",
+        "Team structure and talent management",
+        "Financial oversight and budget allocation",
+        "Client relationship management"
+      ]
+    },
+    {
+      "type": "panel",
+      "title": "Performance Indicators",
+      "items": [
+        "Client retention rate: 94%",
+        "Budget variance: +2.3%",
+        "Team satisfaction: 8.7/10",
+        "Project delivery on-time: 91%"
+      ]
+    },
+    {
+      "type": "panel",
+      "title": "Assigned Resources",
+      "items": [
+        "Managing Director: Sarah Chen",
+        "Finance Lead: Marcus Rodriguez",
+        "Operations Manager: Jennifer Walsh"
+      ]
+    }
+  ],
+  "sourceLinks": [
+    {
+      "label": "Q1 Strategic Plan",
+      "href": "https://docs.company.com/q1-plan"
+    },
+    {
+      "label": "Team Structure",
+      "href": "https://docs.company.com/team-org"
+    },
+    {
+      "label": "Budget Details",
+      "href": "https://sheets.company.com/budget-2026"
+    }
+  ]
+}

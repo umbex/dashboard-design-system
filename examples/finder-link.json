@@ -1,0 +1,7 @@
+{
+  "type": "finder-link",
+  "label": "Inbox",
+  "href": "/inbox",
+  "icon": "mail",
+  "title": "View all messages and notifications"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Supermeeting Block Component",
+  "description": "Small card with heading (h4) and list of items",
+  "type": "object",
+  "properties": {
+    "type": { "const": "supermeeting-block" },
+    "title": {
+      "type": "string",
+      "description": "Block title/heading"
+    },
+    "items": {
+      "type": "array",
+      "description": "List of items",
+      "items": { "type": "string" }
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Additional metadata for the block",
+      "additionalProperties": true
+    }
+  },
+  "required": ["type", "title"]
+}

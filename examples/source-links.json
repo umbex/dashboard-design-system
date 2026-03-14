@@ -1,0 +1,21 @@
+{
+  "type": "source-links",
+  "title": "Reference Resources",
+  "links": [
+    {
+      "label": "Q1 Financial Report",
+      "path": "/reports/q1-financial-2026.pdf",
+      "description": "Comprehensive financial analysis and forecasts"
+    },
+    {
+      "label": "Team Directory",
+      "path": "/team/directory",
+      "description": "Complete contact information and roles"
+    },
+    {
+      "label": "Budget Spreadsheet",
+      "path": "/sheets/budget-allocation-2026",
+      "description": "Detailed budget breakdown by department and project"
+    }
+  ]
+}

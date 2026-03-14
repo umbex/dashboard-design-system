@@ -1,0 +1,10 @@
+{
+  "type": "metadata-block",
+  "label": "Active Domains",
+  "content": 4,
+  "icon": "briefcase",
+  "badge": {
+    "type": "good",
+    "text": "Healthy"
+  }
+}

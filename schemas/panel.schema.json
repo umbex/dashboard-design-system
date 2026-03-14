@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Panel Component",
+  "description": "Generic card container for content, lists, or text",
+  "type": "object",
+  "properties": {
+    "type": { "const": "panel" },
+    "title": {
+      "type": "string",
+      "description": "Panel title/heading"
+    },
+    "items": {
+      "type": "array",
+      "description": "List items or content",
+      "items": {
+        "oneOf": [
+          { "type": "string" },
+          { "type": "object", "properties": { "text": { "type": "string" } } }
+        ]
+      }
+    },
+    "badge": {
+      "type": "object",
+      "description": "Optional status badge",
+      "properties": {
+        "text": { "type": "string" },
+        "type": { "enum": ["good", "watch", "bad", "muted"] }
+      }
+    },
+    "fullwidth": {
+      "type": "boolean",
+      "description": "Span full width"
+    }
+  },
+  "required": ["type", "title"]
+}

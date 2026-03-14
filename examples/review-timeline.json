@@ -1,0 +1,101 @@
+{
+  "type": "review-timeline",
+  "eyebrow": "Upcoming Reviews",
+  "title": "March-April 2026 Review Calendar",
+  "dateRange": {
+    "start": "2026-03-01",
+    "end": "2026-04-04"
+  },
+  "scale": {
+    "months": [
+      {
+        "label": "Mar 2026",
+        "width": 88.57
+      },
+      {
+        "label": "Apr 2026",
+        "width": 11.43
+      }
+    ],
+    "weeks": [
+      {
+        "label": "1-7 Mar",
+        "width": 20
+      },
+      {
+        "label": "8-14 Mar",
+        "width": 20
+      },
+      {
+        "label": "15-21 Mar",
+        "width": 20
+      },
+      {
+        "label": "22-28 Mar",
+        "width": 20
+      },
+      {
+        "label": "29 Mar-4 Apr",
+        "width": 20
+      }
+    ]
+  },
+  "items": [
+    {
+      "title": "Q1 review-cycle preparation start",
+      "category": "People",
+      "date": "2026-03-14",
+      "position": 37.14,
+      "weekGrids": [20, 20, 20, 20, 20]
+    },
+    {
+      "title": "Travel policy escalation meeting deadline",
+      "category": "People",
+      "date": "2026-03-17",
+      "position": 45.71,
+      "weekGrids": [20, 20, 20, 20, 20]
+    },
+    {
+      "title": "Weekly timesheet check",
+      "category": "Managing Director",
+      "date": "2026-03-18",
+      "position": 48.57,
+      "weekGrids": [20, 20, 20, 20, 20]
+    },
+    {
+      "title": "Monthly Supermeeting packet lock",
+      "category": "Agency Management",
+      "date": "2026-03-20",
+      "position": 54.29,
+      "weekGrids": [20, 20, 20, 20, 20]
+    },
+    {
+      "title": "March revenue conversion check",
+      "category": "Agency Management",
+      "date": "2026-03-21",
+      "position": 57.14,
+      "weekGrids": [20, 20, 20, 20, 20]
+    },
+    {
+      "title": "April-June weighted coverage check",
+      "category": "Agency Management",
+      "date": "2026-03-27",
+      "position": 74.29,
+      "weekGrids": [20, 20, 20, 20, 20]
+    },
+    {
+      "title": "Capacity and freelance alignment review",
+      "category": "Agency Management",
+      "date": "2026-03-31",
+      "position": 85.71,
+      "weekGrids": [20, 20, 20, 20, 20]
+    },
+    {
+      "title": "People portfolio review and KPI baseline checkpoint",
+      "category": "People",
+      "date": "2026-04-03",
+      "position": 94.29,
+      "weekGrids": [20, 20, 20, 20, 20]
+    }
+  ]
+}

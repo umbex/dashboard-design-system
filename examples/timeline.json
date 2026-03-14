@@ -1,0 +1,53 @@
+{
+  "type": "timeline",
+  "title": "5-Week Milestone Timeline",
+  "events": [
+    {
+      "title": "Kickoff Meeting",
+      "category": "Planning",
+      "date": "2026-03-01",
+      "position": 0,
+      "track": true
+    },
+    {
+      "title": "Initial Reports Delivered",
+      "category": "Delivery",
+      "date": "2026-03-08",
+      "position": 20,
+      "track": true
+    },
+    {
+      "title": "Mid-Quarter Review",
+      "category": "Review",
+      "date": "2026-03-15",
+      "position": 40,
+      "track": true
+    },
+    {
+      "title": "Budget Adjustment Review",
+      "category": "Planning",
+      "date": "2026-03-22",
+      "position": 60,
+      "track": true
+    },
+    {
+      "title": "Final Checkpoint",
+      "category": "Delivery",
+      "date": "2026-03-29",
+      "position": 80,
+      "track": true
+    },
+    {
+      "title": "Q2 Readiness Gate",
+      "category": "Review",
+      "date": "2026-04-04",
+      "position": 100,
+      "track": true
+    }
+  ],
+  "dateRange": {
+    "start": "2026-03-01",
+    "end": "2026-04-04"
+  },
+  "showScale": true
+}

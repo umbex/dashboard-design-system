@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Metadata Block Component",
+  "description": "Block for displaying metadata and additional information",
+  "type": "object",
+  "properties": {
+    "type": { "const": "metadata-block" },
+    "label": {
+      "type": "string",
+      "description": "Metadata label"
+    },
+    "content": {
+      "type": ["string", "object", "array"],
+      "description": "Metadata content"
+    },
+    "icon": {
+      "type": "string",
+      "description": "Icon identifier"
+    },
+    "badge": {
+      "type": "object",
+      "description": "Optional status badge",
+      "properties": {
+        "type": { "enum": ["good", "watch", "bad", "muted"] },
+        "text": { "type": "string" }
+      }
+    }
+  },
+  "required": ["type", "label", "content"]
+}

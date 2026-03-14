@@ -1,0 +1,31 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Metrics Table Component",
+  "description": "Table for displaying KPI metrics with headers and rows",
+  "type": "object",
+  "properties": {
+    "type": { "const": "metrics-table" },
+    "title": {
+      "type": "string",
+      "description": "Table title"
+    },
+    "headers": {
+      "type": "array",
+      "description": "Table column headers",
+      "items": { "type": "string" }
+    },
+    "rows": {
+      "type": "array",
+      "description": "Table rows",
+      "items": {
+        "type": "array",
+        "items": { "type": ["string", "number"] }
+      }
+    },
+    "responsive": {
+      "type": "boolean",
+      "description": "Enable responsive table layout"
+    }
+  },
+  "required": ["type", "title", "headers", "rows"]
+}

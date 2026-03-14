@@ -1,0 +1,49 @@
+{
+  "type": "metrics-table",
+  "title": "Agency Key Metrics",
+  "headers": [
+    "Metric",
+    "Target",
+    "Current",
+    "Variance",
+    "Status"
+  ],
+  "rows": [
+    [
+      "Revenue",
+      "$2.8M",
+      "$2.65M",
+      "-5.4%",
+      "Watch"
+    ],
+    [
+      "Budget Coverage",
+      "100%",
+      "102.3%",
+      "+2.3%",
+      "Good"
+    ],
+    [
+      "Project Conversion",
+      "75%",
+      "78.5%",
+      "+3.5%",
+      "Good"
+    ],
+    [
+      "Client Retention",
+      "90%",
+      "94.2%",
+      "+4.2%",
+      "Good"
+    ],
+    [
+      "Team Utilization",
+      "85%",
+      "92.1%",
+      "+7.1%",
+      "Good"
+    ]
+  ],
+  "responsive": true
+}

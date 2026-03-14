@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard Design System - Demo</title>
+  <link rel="stylesheet" href="src/design-tokens.css">
+  <link rel="stylesheet" href="src/layout-system.css">
+  <style>
+    body {
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    .demo-container {
+      max-width: 1920px;
+      margin: 0 auto;
+      padding: var(--space-3xl) var(--space-lg);
+    }
+
+    .demo-header {
+      margin-bottom: var(--space-3xl);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: var(--space-2xl);
+    }
+
+    .demo-controls {
+      display: flex;
+      gap: var(--gap-md);
+      flex-wrap: wrap;
+      margin-bottom: var(--space-2xl);
+      padding: var(--space-lg);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+    }
+
+    .control-group {
+      display: flex;
+      gap: var(--gap-sm);
+      align-items: center;
+    }
+
+    .control-group label {
+      font-size: var(--font-size-sm);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    button {
+      padding: var(--space-md) var(--space-lg);
+      border: none;
+      border-radius: var(--radius-lg);
+      background: var(--accent);
+      color: #0b0d10;
+      font-weight: var(--font-weight-semibold);
+      cursor: pointer;
+      transition: background var(--transition-fast);
+    }
+
+    button:hover {
+      background: rgba(125, 211, 199, 0.85);
+    }
+
+    button.secondary {
+      background: var(--line);
+      color: var(--ink);
+    }
+
+    button.secondary:hover {
+      background: rgba(38, 45, 54, 0.8);
+    }
+
+    select {
+      padding: var(--space-sm) var(--space-md);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      background: var(--paper);
+      color: var(--ink);
+      font-size: var(--font-size-base);
+    }
+
+    .demo-section {
+      margin-bottom: var(--space-3xl);
+      padding: var(--space-2xl);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-xl);
+    }
+
+    .demo-section h2 {
+      margin-top: 0;
+      padding-bottom: var(--space-lg);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .demo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: var(--gap-lg);
+      margin-top: var(--space-lg);
+    }
+
+    .component-card {
+      background: linear-gradient(180deg, var(--paper) 0%, var(--paper-2) 100%);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: var(--space-lg);
+    }
+
+    .component-name {
+      font-weight: var(--font-weight-bold);
+      color: var(--accent);
+      margin-bottom: var(--space-sm);
+      font-size: var(--font-size-md);
+    }
+
+    .component-meta {
+      font-size: var(--font-size-xs);
+      color: var(--muted);
+      margin-bottom: var(--space-md);
+    }
+
+    .component-tags {
+      display: flex;
+      gap: var(--gap-xs);
+      flex-wrap: wrap;
+      margin-bottom: var(--space-md);
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 2px 8px;
+      background: rgba(125, 211, 199, 0.1);
+      border: 1px solid rgba(125, 211, 199, 0.3);
+      border-radius: var(--radius-full);
+      font-size: 10px;
+      color: var(--accent);
+      text-transform: uppercase;
+    }
+
+    .output-container {
+      margin-top: var(--space-2xl);
+      padding: var(--space-lg);
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      max-height: 600px;
+      overflow: auto;
+    }
+
+    .json-output {
+      font-family: var(--font-family-mono);
+      font-size: var(--font-size-xs);
+      color: #a8d8ea;
+      line-height: 1.4;
+      white-space: pre-wrap;
+      word-break: break-all;
+    }
+
+    .rendered-output {
+      margin-top: var(--space-2xl);
+      padding: var(--space-lg);
+      background: var(--bg-soft);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: var(--gap-lg);
+      margin-bottom: var(--space-2xl);
+    }
+
+    .stat-box {
+      text-align: center;
+      padding: var(--space-lg);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+    }
+
+    .stat-value {
+      font-size: 32px;
+      font-weight: var(--font-weight-bold);
+      color: var(--accent);
+      margin-bottom: var(--space-sm);
+    }
+
+    .stat-label {
+      font-size: var(--font-size-sm);
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    .copy-btn {
+      font-size: var(--font-size-xs);
+      padding: var(--space-sm) var(--space-md);
+      margin-top: var(--space-md);
+    }
+
+    .info-box {
+      background: rgba(125, 211, 199, 0.1);
+      border: 1px solid rgba(125, 211, 199, 0.3);
+      border-radius: var(--radius-lg);
+      padding: var(--space-lg);
+      margin-bottom: var(--space-lg);
+      color: var(--accent);
+      font-size: var(--font-size-sm);
+    }
+
+    @media (max-width: 719px) {
+      .demo-controls {
+        flex-direction: column;
+      }
+
+      .control-group {
+        flex-direction: column;
+      }
+
+      .demo-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="demo-container">
+    <div class="demo-header">
+      <p class="eyebrow">Dashboard Design System v1.0</p>
+      <h1>Interactive Component Showcase</h1>
+      <p class="headline">
+        Explore the complete design system with reusable components.
+        Test the builder API, view component metadata, and generate dashboards from JSON.
+      </p>
+    </div>
+
+    <!-- Info Box -->
+    <div class="info-box">
+      💡 <strong>Tip:</strong> Load examples from the dropdown, or serve this folder with: <code>python3 -m http.server 8000</code> then visit <code>http://localhost:8000</code>
+    </div>
+
+    <!-- Statistics -->
+    <div class="stats-grid">
+      <div class="stat-box">
+        <div class="stat-value">20</div>
+        <div class="stat-label">Components</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-value">5</div>
+        <div class="stat-label">Core Components</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-value">100%</div>
+        <div class="stat-label">Responsive</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-value">2</div>
+        <div class="stat-label">Themes (Light/Dark)</div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="demo-controls">
+      <div class="control-group">
+        <label for="theme-select">Theme:</label>
+        <select id="theme-select" onchange="changeTheme(this.value)">
+          <option value="dark">Dark (Default)</option>
+          <option value="light">Light</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="component-select">Load Example:</label>
+        <select id="component-select">
+          <option value="">-- Select Component --</option>
+          <option value="hero-section">Hero Section</option>
+          <option value="panel">Panel</option>
+          <option value="priority-list">Priority List</option>
+          <option value="bar-chart">Bar Chart</option>
+          <option value="timeline">Timeline</option>
+          <option value="review-timeline">Review Timeline with Scale</option>
+          <option value="rolling-metrics">Rolling Metrics</option>
+          <option value="domain-card">Domain Card</option>
+          <option value="metrics-table">Metrics Table</option>
+          <option value="prompt-section">Prompt Section</option>
+          <option value="complete-dashboard">Complete Dashboard</option>
+        </select>
+      </div>
+
+      <button onclick="loadExample()">Load Example</button>
+      <button onclick="toggleRegistry()" class="secondary">View Registry</button>
+      <button onclick="exportJSON()" class="secondary">Export as JSON</button>
+    </div>
+
+    <!-- Rendered Output -->
+    <div class="demo-section">
+      <h2>Rendered Output</h2>
+      <div id="rendered-output" class="rendered-output">
+        <p style="color: var(--muted);">Load an example or create a dashboard to see rendered output here.</p>
+      </div>
+    </div>
+
+    <!-- JSON Output -->
+    <div class="demo-section">
+      <h2>JSON Configuration</h2>
+      <div class="output-container">
+        <div id="json-output" class="json-output">// JSON output will appear here</div>
+      </div>
+      <button onclick="copyJSON()" class="copy-btn">Copy JSON</button>
+    </div>
+
+    <!-- Component Registry Section -->
+      <div class="demo-section" id="registry-section" style="display: none;">
+        <h2>Component Registry</h2>
+        <p>
+        This registry contains metadata about all available components.
+        Use this to understand component capabilities, responsive behavior,
+        required fields, and usage recommendations.
+      </p>
+      <div id="registry-content" class="component-card"></div>
+    </div>
+
+    <!-- Component Grid -->
+    <div class="demo-section">
+      <h2>All Components</h2>
+      <div class="demo-grid" id="components-grid"></div>
+    </div>
+  </div>
+
+  <script src="src/design-system.js"></script>
+  <script src="src/component-registry.js"></script>
+
+  <script>
+    /**
+     * INLINE EXAMPLE DATA - Fallback when fetch fails
+     */
+    const INLINE_EXAMPLES = {
+      'hero-section': {
+        type: 'hero-section',
+        eyebrow: { label: 'Agency Operating System', href: '/' },
+        title: 'Dashboard Overview',
+        subtitle: 'Compact executive snapshot',
+        stats: [
+          { value: '4', label: 'Domains' },
+          { value: '15', label: 'Priorities' },
+          { value: '22', label: 'Metrics' }
+        ],
+        configNavigation: [
+          { label: 'Settings', href: '/settings' },
+          { label: 'Dark/Light', href: '#theme-toggle' }
+        ],
+        navigation: [
+          { label: 'Overview', href: '/dashboard', current: true },
+          { label: 'Agency', href: '/agency' },
+          { label: 'People', href: '/people' }
+        ]
+      },
+      'panel': {
+        type: 'panel',
+        title: 'Key Information',
+        items: [
+          'This is a generic card container',
+          'It can hold any content',
+          'Flexible and reusable'
+        ],
+        badge: { type: 'good', text: 'Example' }
+      },
+      'priority-list': {
+        type: 'priority-list',
+        title: 'Sample Priorities',
+        items: [
+          {
+            title: 'Complete Design System',
+            description: 'Finish documentation and examples',
+            badge: { type: 'good', text: 'on-track' },
+            dueDate: '2026-03-31'
+          },
+          {
+            title: 'Review and Optimize',
+            description: 'Ensure all components are responsive',
+            badge: { type: 'watch', text: 'at-risk' },
+            dueDate: '2026-03-28'
+          }
+        ]
+      },
+      'bar-chart': {
+        type: 'bar-chart',
+        title: 'March Coverage',
+        showLabels: true,
+        showValues: true,
+        bars: [
+          { label: 'Locked', value: 97.0, type: 'locked' },
+          { label: 'Weighted', value: 100.8, type: 'weighted' },
+          { label: 'Visible', value: 109.5, type: 'visible' }
+        ]
+      },
+      'timeline': {
+        type: 'timeline',
+        title: 'Upcoming Events',
+        events: [
+          {
+            title: 'System Launch',
+            category: 'Milestone',
+            date: '2026-03-20',
+            position: 50,
+            track: true
+          },
+          {
+            title: 'Final Review',
+            category: 'Review',
+            date: '2026-03-25',
+            position: 80,
+            track: true
+          }
+        ]
+      },
+      'review-timeline': {
+        type: 'review-timeline',
+        eyebrow: 'Upcoming Reviews',
+        title: 'March-April 2026 Review Calendar',
+        dateRange: {
+          start: '2026-03-01',
+          end: '2026-04-05'
+        },
+        scale: {
+          months: [
+            {
+              label: 'Mar 2026',
+              width: 69
+            },
+            {
+              label: 'Apr 2026',
+              width: 31
+            }
+          ],
+          weeks: [
+            {
+              label: '1-7 Mar',
+              width: 20
+            },
+            {
+              label: '8-14 Mar',
+              width: 20
+            },
+            {
+              label: '15-21 Mar',
+              width: 20
+            },
+            {
+              label: '22-28 Mar',
+              width: 20
+            },
+            {
+              label: '29 Mar-4 Apr',
+              width: 20
+            }
+          ]
+        },
+        items: [
+          {
+            title: 'Q1 review-cycle preparation start',
+            category: 'People',
+            date: '2026-03-14',
+            position: 31.43,
+            weekGrids: [20, 20, 20, 20, 20]
+          },
+          {
+            title: 'Travel policy escalation meeting deadline',
+            category: 'People',
+            date: '2026-03-17',
+            position: 38.57,
+            weekGrids: [20, 20, 20, 20, 20]
+          },
+          {
+            title: 'Monthly Supermeeting packet lock',
+            category: 'Agency Management',
+            date: '2026-03-20',
+            position: 45.71,
+            weekGrids: [20, 20, 20, 20, 20]
+          },
+          {
+            title: 'March revenue conversion check',
+            category: 'Agency Management',
+            date: '2026-03-21',
+            position: 47.14,
+            weekGrids: [20, 20, 20, 20, 20]
+          },
+          {
+            title: 'Capacity and freelance alignment review',
+            category: 'Agency Management',
+            date: '2026-03-25',
+            position: 55.71,
+            weekGrids: [20, 20, 20, 20, 20]
+          },
+          {
+            title: 'April planning session',
+            category: 'Planning',
+            date: '2026-03-28',
+            position: 62.86,
+            weekGrids: [20, 20, 20, 20, 20]
+          },
+          {
+            title: 'Q2 budget allocation review',
+            category: 'Finance',
+            date: '2026-04-02',
+            position: 72.86,
+            weekGrids: [20, 20, 20, 20, 20]
+          }
+        ]
+      },
+      'rolling-metrics': {
+        type: 'rolling-metrics',
+        title: 'Rolling Budget Window',
+        rule: 'Always review the current month, the prior three months when available, and the next three months.',
+        observation: 'Observation month 2026-03',
+        summaryCards: [
+          {
+            label: 'Closed months coverage',
+            value: '99.3%',
+            detail: 'Jan-Feb converted EUR 1.659m vs target EUR 1.671m',
+            badge: { type: 'watch', text: 'watch' }
+          }
+        ],
+        months: [
+          {
+            name: 'Mar',
+            state: 'current',
+            target: 'Target EUR 951k',
+            bars: [
+              { label: 'Locked', type: 'locked', value: 97.0 },
+              { label: 'Weighted', type: 'weighted', value: 100.8 },
+              { label: 'Visible', type: 'visible', value: 109.5 }
+            ],
+            note: 'Recoverable month, but conversion work needs active steering.',
+            badge: { type: 'watch', text: 'current' }
+          }
+        ]
+      },
+      'domain-card': {
+        type: 'domain-card',
+        eyebrow: 'sample-domain',
+        title: 'Sample Domain',
+        headline: 'This demonstrates a domain card with content.'
+      },
+      'metrics-table': {
+        type: 'metrics-table',
+        title: 'Key Metrics',
+        headers: ['Metric', 'Current', 'Target', 'Status'],
+        rows: [
+          ['Component Count', '20', '20', { type: 'badge', badgeType: 'good', text: 'good' }],
+          ['Responsive', '100%', '100%', { type: 'badge', badgeType: 'good', text: 'good' }],
+          ['Documentation', '100%', '100%', { type: 'badge', badgeType: 'good', text: 'good' }]
+        ]
+      },
+      'prompt-section': {
+        type: 'prompt-section',
+        title: 'Prompt Assistant',
+        endpoint: '/api/prompt',
+        method: 'POST',
+        placeholder: 'Ask the backend to analyze this dashboard section...',
+        submitLabel: 'Send Prompt',
+        maxFiles: 5,
+        allowFiles: true,
+        includeSelectionContext: true,
+        responseMode: 'json',
+        overlay: {
+          enabled: true,
+          trigger: 'both',
+          hotkey: 'Alt+K',
+          title: 'Quick Prompt'
+        }
+      },
+      'complete-dashboard': {
+        meta: { theme: 'dark' },
+        components: [
+          {
+            type: 'hero-section',
+            title: 'Complete Dashboard Example',
+            stats: [
+              { value: '20', label: 'Components' },
+              { value: '100%', label: 'Responsive' }
+            ]
+          },
+          {
+            type: 'panel',
+            title: 'Overview',
+            items: ['This is a complete dashboard example', 'Using multiple component types']
+          },
+          {
+            type: 'prompt-section',
+            title: 'Prompt Assistant',
+            endpoint: '/api/prompt',
+            method: 'POST',
+            placeholder: 'Ask the backend to analyze this dashboard...',
+            submitLabel: 'Send Prompt',
+            maxFiles: 5,
+            allowFiles: true,
+            includeSelectionContext: true,
+            responseMode: 'json',
+            overlay: {
+              enabled: true,
+              trigger: 'both',
+              hotkey: 'Alt+K',
+              title: 'Quick Prompt'
+            }
+          }
+        ]
+      }
+    };
+
+    /**
+     * Theme switching
+     */
+    function changeTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      localStorage.setItem('dashboard-theme', theme);
+    }
+
+    /**
+     * Load theme from localStorage
+     */
+    function loadTheme() {
+      const saved = localStorage.getItem('dashboard-theme') || 'dark';
+      changeTheme(saved);
+      document.getElementById('theme-select').value = saved;
+    }
+
+    /**
+     * Toggle registry view
+     */
+    function toggleRegistry() {
+      const section = document.getElementById('registry-section');
+      section.style.display = section.style.display === 'none' ? 'block' : 'none';
+
+      if (section.style.display === 'block') {
+        renderRegistry();
+      }
+    }
+
+    /**
+     * Render component registry
+     */
+    function renderRegistry() {
+      const content = document.getElementById('registry-content');
+      const stats = ComponentRegistry.getStatistics();
+
+      let html = `
+        <h4>Registry Statistics</h4>
+        <ul>
+          <li><strong>Total Components:</strong> ${stats.total}</li>
+          <li><strong>Core Components:</strong> ${stats.coreCount}</li>
+          <li><strong>Secondary:</strong> ${stats.secondaryCount}</li>
+          <li><strong>Tertiary:</strong> ${stats.tertiaryCount}</li>
+          <li><strong>Categories:</strong> ${stats.categories.join(', ')}</li>
+        </ul>
+
+        <h4>Component List</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Display Name</th>
+              <th>Category</th>
+              <th>Priority</th>
+              <th>Tags</th>
+            </tr>
+          </thead>
+          <tbody>
+      `;
+
+      ComponentRegistry.getAllComponents().forEach(comp => {
+        html += `
+          <tr>
+            <td><strong>${comp.name}</strong></td>
+            <td>${comp.displayName}</td>
+            <td>${comp.category}</td>
+            <td>${comp.priority}</td>
+            <td>${comp.tags.slice(0, 3).join(', ')}</td>
+          </tr>
+        `;
+      });
+
+      html += `
+          </tbody>
+        </table>
+      `;
+
+      content.innerHTML = html;
+    }
+
+    /**
+     * Render components grid
+     */
+    function renderComponentsGrid() {
+      const grid = document.getElementById('components-grid');
+      const components = ComponentRegistry.getAllComponents();
+
+      let html = '';
+      components.forEach(comp => {
+        html += `
+          <div class="component-card">
+            <div class="component-name">${comp.displayName}</div>
+            <div class="component-meta">${comp.description.substring(0, 100)}...</div>
+            <div class="component-tags">
+              ${comp.tags.slice(0, 3).map(tag => `<span class="tag">${tag}</span>`).join('')}
+            </div>
+            <small style="color: var(--muted);">
+              <strong>Priority:</strong> ${comp.priority} |
+              <strong>Category:</strong> ${comp.category}
+            </small>
+          </div>
+        `;
+      });
+
+      grid.innerHTML = html;
+    }
+
+    /**
+     * Load example JSON
+     */
+    async function loadExample() {
+      const componentSelect = document.getElementById('component-select');
+      const selectedComponent = componentSelect.value;
+
+      if (!selectedComponent) {
+        alert('Please select a component');
+        return;
+      }
+
+      try {
+        let data;
+
+        // Try to fetch from file first
+        try {
+          const response = await fetch(`examples/${selectedComponent}.json`);
+          if (!response.ok) throw new Error('File not found');
+          data = await response.json();
+        } catch (e) {
+          // Fallback to inline data
+          if (INLINE_EXAMPLES[selectedComponent]) {
+            data = INLINE_EXAMPLES[selectedComponent];
+            console.log('Using inline example data (fetch failed, using fallback)');
+          } else {
+            throw new Error(`No example data found for ${selectedComponent}`);
+          }
+        }
+
+        // Display JSON
+        document.getElementById('json-output').textContent = JSON.stringify(data, null, 2);
+
+        // Render output
+        if (data.type === 'hero-section') {
+          renderHeroExample(data);
+        } else if (data.type === 'complete-dashboard' || data.components) {
+          renderCompleteDashboard(data);
+        } else {
+          renderGenericComponent(data);
+        }
+      } catch (error) {
+        alert(`Error loading example: ${error.message}`);
+        console.error(error);
+      }
+    }
+
+    /**
+     * Render hero section example
+     */
+    function renderHeroExample(data) {
+      const builder = DashboardBuilder.create();
+      builder.addHeroSection(data);
+      const rendered = builder.render();
+      document.getElementById('rendered-output').innerHTML = '';
+      document.getElementById('rendered-output').appendChild(rendered);
+    }
+
+    /**
+     * Render complete dashboard
+     */
+    function renderCompleteDashboard(data) {
+      const builder = DashboardBuilder.fromJSON(data);
+      const rendered = builder.render();
+      document.getElementById('rendered-output').innerHTML = '';
+      document.getElementById('rendered-output').appendChild(rendered);
+    }
+
+    /**
+     * Render generic component
+     */
+    function renderGenericComponent(data) {
+      const builder = DashboardBuilder.create();
+
+      switch (data.type) {
+        case 'panel':
+          builder.addPanel(data);
+          break;
+        case 'priority-list':
+          builder.addPriorityList(data);
+          break;
+        case 'bar-chart':
+          builder.addBarChart(data);
+          break;
+        case 'timeline':
+          builder.addTimeline(data);
+          break;
+        case 'review-timeline':
+          builder.addReviewTimeline(data);
+          break;
+        case 'review-scale':
+          builder.addReviewScale(data);
+          break;
+        case 'rolling-metrics':
+          builder.addRollingMetrics(data);
+          break;
+        case 'domain-card':
+          builder.addDomainCard(data);
+          break;
+        case 'metrics-table':
+        case 'table-responsive':
+          builder.addMetricsTable(data);
+          break;
+        case 'prompt-section':
+          builder.addPromptSection(data);
+          break;
+        case 'section-header':
+          builder.addSectionHeader(data);
+          break;
+        case 'open-point-list':
+          builder.addOpenPointList(data);
+          break;
+        case 'source-links':
+          builder.addSourceLinks(data);
+          break;
+        case 'stat-card':
+        case 'summary-card':
+        case 'metadata-block':
+          builder.addMetadataBlock(data);
+          break;
+        case 'finder-link':
+          builder.addFinderLink(data);
+          break;
+        case 'supermeeting-block':
+          builder.addSupermeetingBlock(data);
+          break;
+        case 'card-grid':
+          builder.addCardGrid(data);
+          break;
+        default:
+          builder.addCustom(data);
+      }
+
+      const rendered = builder.render();
+      document.getElementById('rendered-output').innerHTML = '';
+      document.getElementById('rendered-output').appendChild(rendered);
+    }
+
+    /**
+     * Copy JSON to clipboard
+     */
+    function copyJSON() {
+      const jsonText = document.getElementById('json-output').textContent;
+      navigator.clipboard.writeText(jsonText).then(() => {
+        alert('JSON copied to clipboard!');
+      }).catch(err => {
+        alert('Error copying to clipboard');
+      });
+    }
+
+    /**
+     * Export current configuration
+     */
+    function exportJSON() {
+      const jsonText = document.getElementById('json-output').textContent;
+      if (jsonText === '// JSON output will appear here') {
+        alert('Load an example first');
+        return;
+      }
+
+      const blob = new Blob([jsonText], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'dashboard-config.json';
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    /**
+     * Initialize demo on load
+     */
+    window.addEventListener('load', () => {
+      loadTheme();
+      renderComponentsGrid();
+    });
+  </script>
+</body>
+</html>

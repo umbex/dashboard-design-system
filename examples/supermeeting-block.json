@@ -1,0 +1,15 @@
+{
+  "type": "supermeeting-block",
+  "title": "Agency Health",
+  "items": [
+    "Budget allocation optimized",
+    "Team morale: Excellent",
+    "Client satisfaction: 4.8/5.0",
+    "Project velocity: +12% vs last quarter"
+  ],
+  "metadata": {
+    "lastReview": "2026-03-14",
+    "nextReview": "2026-03-21",
+    "trend": "improving"
+  }
+}

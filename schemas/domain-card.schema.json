@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Domain Card Component",
+  "description": "Section card for domain/topic with nested content and links",
+  "type": "object",
+  "properties": {
+    "type": { "const": "domain-card" },
+    "eyebrow": {
+      "type": "string",
+      "description": "Small label above title"
+    },
+    "title": {
+      "type": "string",
+      "description": "Card title"
+    },
+    "headline": {
+      "type": "string",
+      "description": "Main headline text"
+    },
+    "status": {
+      "enum": ["active", "archived"],
+      "description": "Domain status"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date",
+      "description": "Last update date"
+    },
+    "content": {
+      "type": "array",
+      "description": "Array of nested components",
+      "items": { "type": "object" }
+    },
+    "sourceLinks": {
+      "type": "array",
+      "description": "Reference links",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": { "type": "string" },
+          "href": { "type": "string" }
+        },
+        "required": ["label", "href"]
+      }
+    }
+  },
+  "required": ["type", "title"]
+}

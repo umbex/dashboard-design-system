@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Stat Card Component",
+  "description": "Single stat card displaying a value with label and optional trend",
+  "type": "object",
+  "properties": {
+    "type": { "const": "stat-card" },
+    "value": {
+      "type": ["string", "number"],
+      "description": "Main value to display"
+    },
+    "label": {
+      "type": "string",
+      "description": "Stat label/description"
+    },
+    "icon": {
+      "type": "string",
+      "description": "Icon identifier"
+    },
+    "trend": {
+      "type": "object",
+      "description": "Trend indicator",
+      "properties": {
+        "direction": { "enum": ["up", "down", "neutral"] },
+        "percent": { "type": "number" },
+        "label": { "type": "string" }
+      }
+    },
+    "unit": {
+      "type": "string",
+      "description": "Unit of measurement"
+    }
+  },
+  "required": ["type", "value", "label"]
+}

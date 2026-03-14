@@ -1,0 +1,78 @@
+{
+  "type": "hero-section",
+  "eyebrow": {
+    "label": "Agency Operating System",
+    "href": "/"
+  },
+  "title": "Dashboard Overview",
+  "subtitle": "Real-time operating signals for Q1 2026",
+  "quote": "Stay ahead of priorities with live data insights",
+  "reflection": "Last updated: 14 Mar 2026, 09:45 AM",
+  "stats": [
+    {
+      "value": 4,
+      "label": "domains"
+    },
+    {
+      "value": 12,
+      "label": "priorities"
+    },
+    {
+      "value": 47,
+      "label": "metrics"
+    },
+    {
+      "value": 8,
+      "label": "generated"
+    }
+  ],
+  "configNavigation": [
+    {
+      "label": "Settings",
+      "href": "/settings"
+    },
+    {
+      "label": "Dark/Light",
+      "href": "#theme-toggle"
+    }
+  ],
+  "modules": [
+    {
+      "title": "Current Open Points",
+      "items": [
+        {
+          "id": "Q1",
+          "text": "What decision raises revenue quality, not just activity?"
+        },
+        {
+          "id": "Q2",
+          "text": "Where should ambiguity become owner plus deadline?"
+        }
+      ]
+    },
+    {
+      "title": "Today's AI News",
+      "emptyText": "No fresh OpenAI news is available yet.",
+      "footnote": "Source: OpenAI News RSS"
+    }
+  ],
+  "navigation": [
+    {
+      "label": "Overview",
+      "href": "/dashboard",
+      "current": true
+    },
+    {
+      "label": "Agency",
+      "href": "/agency"
+    },
+    {
+      "label": "People",
+      "href": "/people"
+    },
+    {
+      "label": "Advisor",
+      "href": "/advisor"
+    }
+  ]
+}

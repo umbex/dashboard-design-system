@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Card Grid Component",
+  "description": "Grid layout for organizing small cards",
+  "type": "object",
+  "properties": {
+    "type": { "const": "card-grid" },
+    "cards": {
+      "type": "array",
+      "description": "Array of card objects",
+      "items": { "type": "object" }
+    },
+    "columns": {
+      "enum": [2, 3, 4],
+      "description": "Number of columns in grid"
+    },
+    "gap": {
+      "enum": ["xs", "sm", "md", "lg"],
+      "description": "Space between cards"
+    }
+  },
+  "required": ["type", "cards"]
+}

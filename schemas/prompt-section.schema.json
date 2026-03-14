@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Prompt Section Component",
+  "description": "Interactive prompt form with optional multi-file upload and backend submission",
+  "type": "object",
+  "properties": {
+    "type": { "const": "prompt-section" },
+    "title": { "type": "string" },
+    "endpoint": { "type": "string", "description": "Backend API endpoint" },
+    "method": { "type": "string", "enum": ["POST", "PUT", "PATCH", "post", "put", "patch"] },
+    "placeholder": { "type": "string" },
+    "submitLabel": { "type": "string" },
+    "maxFiles": { "type": "number", "minimum": 1 },
+    "accept": { "type": "string" },
+    "allowFiles": { "type": "boolean" },
+    "includeSelectionContext": { "type": "boolean" },
+    "showResponse": { "type": "boolean" },
+    "responseMode": { "type": "string", "enum": ["json", "text"] },
+    "extraFields": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "overlay": {
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "trigger": { "type": "string", "enum": ["option-click", "hotkey", "both"] },
+        "hotkey": { "type": "string" },
+        "title": { "type": "string" },
+        "endpoint": { "type": "string" },
+        "method": { "type": "string" },
+        "placeholder": { "type": "string" },
+        "submitLabel": { "type": "string" },
+        "maxFiles": { "type": "number", "minimum": 1 },
+        "accept": { "type": "string" },
+        "allowFiles": { "type": "boolean" },
+        "includeSelectionContext": { "type": "boolean" },
+        "responseMode": { "type": "string", "enum": ["json", "text"] },
+        "extraFields": {
+          "type": "object",
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "required": ["type", "endpoint"]
+}

@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "theme": "dark"
+  },
+  "components": [
+    {
+      "type": "hero-section",
+      "eyebrow": "Agency Overview",
+      "title": "Dashboard Title",
+      "subtitle": "Real-time performance metrics for Q1 2026",
+      "quote": "Stay ahead of priorities with live data insights",
+      "reflection": "Last updated: 14 Mar 2026, 09:45 AM",
+      "stats": [
+        {
+          "value": 4,
+          "label": "domains"
+        },
+        {
+          "value": 12,
+          "label": "priorities"
+        },
+        {
+          "value": 47,
+          "label": "metrics"
+        },
+        {
+          "value": 8,
+          "label": "generated"
+        }
+      ]
+    },
+    {
+      "type": "panel-grid",
+      "columns": "3col",
+      "gap": "md",
+      "panels": [
+        {
+          "type": "panel",
+          "title": "Financial Summary",
+          "items": [
+            "Total Budget: $2.45M",
+            "Current Spend: $2.08M (85%)",
+            "Remaining: $370K",
+            "Status: On Track"
+          ],
+          "badge": {
+            "type": "good",
+            "text": "Healthy"
+          }
+        },
+        {
+          "type": "panel",
+          "title": "Critical Priorities",
+          "items": [
+            "Q1 Final Report - Mar 31",
+            "Budget Planning Session - Apr 5",
+            "Team Offsite Meeting - Apr 12"
+          ],
+          "badge": {
+            "type": "watch",
+            "text": "Monitor"
+          }
+        },
+        {
+          "type": "panel",
+          "title": "Team Performance",
+          "items": [
+            "Utilization: 92%",
+            "Satisfaction: 8.7/10",
+            "Retention: 94.2%",
+            "Open Roles: 2"
+          ],
+          "badge": {
+            "type": "good",
+            "text": "Strong"
+          }
+        }
+      ]
+    },
+    {
+      "type": "section-header",
+      "eyebrow": "KEY METRICS",
+      "title": "Agency Performance",
+      "meta": [
+        {
+          "label": "Period",
+          "value": "Q1 2026"
+        },
+        {
+          "label": "Updated",
+          "value": "14 Mar 2026"
+        }
+      ],
+      "badge": {
+        "type": "good",
+        "text": "Current"
+      }
+    },
+    {
+      "type": "card-grid",
+      "columns": 3,
+      "gap": "sm",
+      "cards": [
+        {
+          "type": "metadata-block",
+          "label": "Revenue",
+          "content": "$2.65M",
+          "icon": "dollar",
+          "badge": {
+            "type": "watch",
+            "text": "94.6%"
+          }
+        },
+        {
+          "type": "metadata-block",
+          "label": "Budget Coverage",
+          "content": "102.3%",
+          "icon": "chart",
+          "badge": {
+            "type": "good",
+            "text": "Strong"
+          }
+        },
+        {
+          "type": "metadata-block",
+          "label": "Client Retention",
+          "content": "94.2%",
+          "icon": "check",
+          "badge": {
+            "type": "good",
+            "text": "Excellent"
+          }
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "title": "Q1 2026 Milestones",
+      "events": [
+        {
+          "title": "Quarter Kickoff",
+          "category": "Planning",
+          "date": "2026-03-01",
+          "position": 5
+        },
+        {
+          "title": "Mid-Quarter Review",
+          "category": "Review",
+          "date": "2026-03-14",
+          "position": 45
+        },
+        {
+          "title": "Q1 Final Report",
+          "category": "Delivery",
+          "date": "2026-03-31",
+          "position": 100
+        }
+      ],
+      "dateRange": {
+        "start": "2026-03-01",
+        "end": "2026-03-31"
+      }
+    },
+    {
+      "type": "rolling-metrics",
+      "title": "Rolling Budget Analysis",
+      "summaryCards": [
+        {
+          "label": "Total Budget",
+          "value": "$2.45M",
+          "detail": "YTD allocation",
+          "badge": {
+            "type": "good",
+            "text": "On Budget"
+          }
+        },
+        {
+          "label": "Spend Rate",
+          "value": "85%",
+          "detail": "of allocated",
+          "badge": {
+            "type": "good",
+            "text": "Normal"
+          }
+        }
+      ],
+      "months": [
+        {
+          "name": "January",
+          "state": "past",
+          "target": 750000,
+          "note": "Under budget by $25K"
+        },
+        {
+          "name": "February",
+          "state": "past",
+          "target": 750000,
+          "note": "Over budget by $30K"
+        },
+        {
+          "name": "March",
+          "state": "current",
+          "target": 950000,
+          "note": "On track, projected under"
+        }
+      ]
+    },
+    {
+      "type": "domain-card",
+      "eyebrow": "STRATEGIC DOMAIN",
+      "title": "Agency Management",
+      "headline": "Comprehensive oversight and operational excellence",
+      "status": "active",
+      "updated": "2026-03-14",
+      "content": [
+        {
+          "type": "panel",
+          "title": "Key Responsibilities",
+          "items": [
+            "Strategic planning and quarterly reviews",
+            "Team structure and talent management",
+            "Financial oversight and budget allocation"
+          ]
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Q1 Strategic Plan",
+          "href": "https://docs.company.com/q1-plan"
+        }
+      ]
+    },
+    {
+      "type": "priority-list",
+      "title": "Critical Priorities",
+      "items": [
+        {
+          "title": "Budget Review Meeting",
+          "description": "Present Q1 spending analysis",
+          "badge": {
+            "type": "watch",
+            "text": "Due Soon"
+          },
+          "dueDate": "2026-03-16"
+        },
+        {
+          "title": "Finalize Team Structure",
+          "description": "Coordinate new assignments",
+          "badge": {
+            "type": "good",
+            "text": "In Progress"
+          },
+          "dueDate": "2026-03-20"
+        }
+      ],
+      "showDates": true,
+      "showBadges": true
+    },
+    {
+      "type": "open-point-list",
+      "title": "Strategic Questions",
+      "items": [
+        {
+          "id": "Q1",
+          "question": "How can we improve revenue growth for Q2?",
+          "badge": {
+            "type": "watch",
+            "text": "High Priority"
+          }
+        },
+        {
+          "id": "Q2",
+          "question": "What changes would maximize team efficiency?",
+          "badge": {
+            "type": "muted",
+            "text": "In Discussion"
+          }
+        }
+      ]
+    },
+    {
+      "type": "prompt-section",
+      "title": "Prompt Assistant",
+      "endpoint": "/api/prompt",
+      "method": "POST",
+      "placeholder": "Ask the backend to analyze this dashboard section...",
+      "submitLabel": "Send Prompt",
+      "maxFiles": 5,
+      "allowFiles": true,
+      "includeSelectionContext": true,
+      "responseMode": "json",
+      "overlay": {
+        "enabled": true,
+        "trigger": "both",
+        "hotkey": "Alt+K",
+        "title": "Quick Prompt"
+      }
+    },
+    {
+      "type": "source-links",
+      "title": "Reference Resources",
+      "links": [
+        {
+          "label": "Q1 Financial Report",
+          "path": "/reports/q1-financial-2026.pdf",
+          "description": "Comprehensive financial analysis"
+        },
+        {
+          "label": "Budget Spreadsheet",
+          "path": "/sheets/budget-allocation-2026",
+          "description": "Detailed budget breakdown"
+        }
+      ]
+    }
+  ]
+}

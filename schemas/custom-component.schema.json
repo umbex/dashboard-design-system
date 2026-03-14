@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Custom Component",
+  "description": "Generic fallback component for custom content",
+  "type": "object",
+  "properties": {
+    "type": { "const": "custom" },
+    "content": {
+      "type": "object",
+      "description": "Custom content object",
+      "additionalProperties": true
+    },
+    "html": {
+      "type": "string",
+      "description": "Optional raw HTML content"
+    }
+  },
+  "required": ["type"]
+}

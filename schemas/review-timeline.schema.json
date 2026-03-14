@@ -1,0 +1,113 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Review Timeline Component",
+  "description": "Complete review timeline with scale header (months/weeks) and timeline items with graphic tracks",
+  "type": "object",
+  "properties": {
+    "type": {
+      "const": "review-timeline",
+      "description": "Component type identifier"
+    },
+    "title": {
+      "type": "string",
+      "description": "Timeline section title (e.g., 'Upcoming Reviews')"
+    },
+    "eyebrow": {
+      "type": "string",
+      "description": "Small label above title"
+    },
+    "dateRange": {
+      "type": "object",
+      "description": "Overall date range for the timeline",
+      "properties": {
+        "start": {
+          "type": "string",
+          "format": "date",
+          "description": "Timeline start date (YYYY-MM-DD)"
+        },
+        "end": {
+          "type": "string",
+          "format": "date",
+          "description": "Timeline end date (YYYY-MM-DD)"
+        }
+      }
+    },
+    "scale": {
+      "type": "object",
+      "description": "Timeline scale configuration",
+      "properties": {
+        "months": {
+          "type": "array",
+          "description": "Month segments for scale header",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": { "type": "string", "description": "Month label (e.g., 'Mar 2026')" },
+              "width": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100,
+                "description": "Width percentage (0-100)"
+              }
+            }
+          }
+        },
+        "weeks": {
+          "type": "array",
+          "description": "Week segments for scale header",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": { "type": "string", "description": "Week label (e.g., '9-15 Mar')" },
+              "width": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100,
+                "description": "Width percentage (0-100)"
+              }
+            }
+          }
+        }
+      }
+    },
+    "items": {
+      "type": "array",
+      "description": "Array of review timeline items",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "Review item title"
+          },
+          "category": {
+            "type": "string",
+            "description": "Category/department (e.g., 'People', 'Agency Management')"
+          },
+          "date": {
+            "type": "string",
+            "format": "date",
+            "description": "Item date (YYYY-MM-DD)"
+          },
+          "position": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100,
+            "description": "Position on timeline scale (0-100)"
+          },
+          "weekGrids": {
+            "type": "array",
+            "description": "Week grid width configuration for this item",
+            "items": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        },
+        "required": ["title", "date"]
+      }
+    }
+  },
+  "required": ["type", "items"]
+}

@@ -1,0 +1,25 @@
+{
+  "type": "prompt-section",
+  "title": "Prompt Assistant",
+  "endpoint": "/api/prompt",
+  "method": "POST",
+  "placeholder": "Ask the backend to analyze the selected section...",
+  "submitLabel": "Send Prompt",
+  "maxFiles": 8,
+  "accept": ".pdf,.md,.txt,.csv,.json,.png,.jpg",
+  "allowFiles": true,
+  "includeSelectionContext": true,
+  "showResponse": true,
+  "responseMode": "json",
+  "extraFields": {
+    "context": "dashboard"
+  },
+  "overlay": {
+    "enabled": true,
+    "trigger": "both",
+    "hotkey": "Alt+K",
+    "title": "Contextual Prompt",
+    "submitLabel": "Send",
+    "placeholder": "In relation to selected text append this comment..."
+  }
+}

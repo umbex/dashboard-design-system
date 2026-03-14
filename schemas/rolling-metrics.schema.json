@@ -1,0 +1,63 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Rolling Metrics Component",
+  "description": "Rolling budget/metrics dashboard with monthly tracking",
+  "type": "object",
+  "properties": {
+    "type": { "const": "rolling-metrics" },
+    "title": {
+      "type": "string",
+      "description": "Metrics dashboard title"
+    },
+    "summaryCards": {
+      "type": "array",
+      "description": "Summary metric cards",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": { "type": "string" },
+          "value": { "type": ["string", "number"] },
+          "detail": { "type": "string" },
+          "badge": {
+            "type": "object",
+            "properties": {
+              "type": { "enum": ["good", "watch", "bad", "muted"] },
+              "text": { "type": "string" }
+            }
+          }
+        },
+        "required": ["label", "value"]
+      }
+    },
+    "months": {
+      "type": "array",
+      "description": "Monthly metric data",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "state": {
+            "enum": ["past", "current", "future"],
+            "description": "Month state relative to now"
+          },
+          "target": { "type": "number" },
+          "bars": { "type": "array" },
+          "note": { "type": "string" },
+          "badge": {
+            "type": "object",
+            "properties": {
+              "type": { "enum": ["good", "watch", "bad", "muted"] },
+              "text": { "type": "string" }
+            }
+          }
+        },
+        "required": ["name"]
+      }
+    },
+    "observation": {
+      "type": "string",
+      "description": "Overall observation or note"
+    }
+  },
+  "required": ["type", "title"]
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Base Component Schema",
+  "description": "Base schema for all design system components",
+  "type": "object",
+  "properties": {
+    "type": {
+      "type": "string",
+      "description": "Component type (e.g., panel, hero-section, timeline)"
+    },
+    "id": {
+      "type": "string",
+      "description": "Unique identifier for the component"
+    },
+    "className": {
+      "type": "string",
+      "description": "Additional CSS classes"
+    },
+    "responsive": {
+      "type": ["string", "object"],
+      "description": "Responsive behavior: 'auto', 'fullwidth', or breakpoint config",
+      "enum": ["auto", "fullwidth"]
+    },
+    "theme": {
+      "type": "string",
+      "enum": ["dark", "light"],
+      "description": "Override theme for this component"
+    },
+    "meta": {
+      "type": "object",
+      "description": "Metadata (hidden, archived, etc.)",
+      "properties": {
+        "hidden": { "type": "boolean" },
+        "archived": { "type": "boolean" },
+        "tags": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  },
+  "required": ["type"]
+}

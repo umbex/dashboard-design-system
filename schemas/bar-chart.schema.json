@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Bar Chart Component",
+  "description": "Progress and bar visualization with multiple display types",
+  "type": "object",
+  "properties": {
+    "type": { "const": "bar-chart" },
+    "title": {
+      "type": "string",
+      "description": "Chart title"
+    },
+    "bars": {
+      "type": "array",
+      "description": "Array of bar data",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": { "type": "string" },
+          "value": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100,
+            "description": "Bar value (0-100)"
+          },
+          "type": {
+            "enum": ["locked", "weighted", "visible"],
+            "description": "Bar display type"
+          }
+        },
+        "required": ["label", "value", "type"]
+      }
+    },
+    "showLabels": {
+      "type": "boolean",
+      "description": "Display bar labels"
+    },
+    "showValues": {
+      "type": "boolean",
+      "description": "Display bar values"
+    }
+  },
+  "required": ["type", "title", "bars"]
+}

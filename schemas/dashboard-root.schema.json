@@ -1,0 +1,40 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Dashboard Root Configuration",
+  "description": "Root configuration for a complete dashboard with metadata and components",
+  "type": "object",
+  "properties": {
+    "meta": {
+      "type": "object",
+      "description": "Dashboard metadata configuration",
+      "properties": {
+        "theme": {
+          "enum": ["dark", "light", "auto"],
+          "description": "Dashboard theme"
+        },
+        "locale": {
+          "type": "string",
+          "description": "Locale/language setting"
+        },
+        "responsive": {
+          "type": "boolean",
+          "description": "Enable responsive design"
+        }
+      }
+    },
+    "components": {
+      "type": "array",
+      "description": "Array of dashboard components",
+      "items": { "type": "object" }
+    },
+    "sections": {
+      "type": "array",
+      "description": "Legacy alias of components",
+      "items": { "type": "object" }
+    }
+  },
+  "anyOf": [
+    { "required": ["components"] },
+    { "required": ["sections"] }
+  ]
+}

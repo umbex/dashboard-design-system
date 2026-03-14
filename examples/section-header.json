@@ -1,0 +1,23 @@
+{
+  "type": "section-header",
+  "eyebrow": "PERFORMANCE METRICS",
+  "title": "Financial Overview",
+  "meta": [
+    {
+      "label": "Period",
+      "value": "Q1 2026"
+    },
+    {
+      "label": "Updated",
+      "value": "14 Mar 2026"
+    },
+    {
+      "label": "Data Quality",
+      "value": "100%"
+    }
+  ],
+  "badge": {
+    "type": "good",
+    "text": "Current"
+  }
+}

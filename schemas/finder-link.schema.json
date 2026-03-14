@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Finder Link Component",
+  "description": "Link button with icon",
+  "type": "object",
+  "properties": {
+    "type": { "const": "finder-link" },
+    "label": {
+      "type": "string",
+      "description": "Link label text"
+    },
+    "href": {
+      "type": "string",
+      "description": "Link destination URL"
+    },
+    "icon": {
+      "type": "string",
+      "description": "Icon identifier or name"
+    },
+    "title": {
+      "type": "string",
+      "description": "Link title/tooltip"
+    }
+  },
+  "required": ["type", "label", "href"]
+}

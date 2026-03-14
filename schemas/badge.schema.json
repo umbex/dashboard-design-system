@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Badge Component",
+  "description": "Status badge inline indicator for marking status states",
+  "type": "object",
+  "properties": {
+    "type": { "const": "badge" },
+    "text": {
+      "type": "string",
+      "description": "Badge label text"
+    },
+    "badgeType": {
+      "type": "string",
+      "enum": ["good", "watch", "bad", "muted"],
+      "description": "Badge type/status indicator"
+    },
+    "variant": {
+      "type": "string",
+      "enum": ["good", "watch", "bad", "muted"],
+      "description": "Alias of badgeType for compatibility"
+    },
+    "inline": {
+      "type": "boolean",
+      "description": "Display inline with text"
+    }
+  },
+  "required": ["type", "text"],
+  "anyOf": [
+    { "required": ["badgeType"] },
+    { "required": ["variant"] }
+  ]
+}
