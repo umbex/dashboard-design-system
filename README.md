@@ -101,6 +101,10 @@ Il comando include:
 - smoke test renderer (`node --test tests/render-smoke.test.js`)
 - validazione examples/schemas (`node scripts/validate-examples.js`)
 
+Nota:
+- I test QA non richiedono un webserver locale.
+- Un webserver locale serve solo per visualizzare `demo.html` / `ibm-dashboard.html` nel browser.
+
 ## Contract freeze
 
 - `AGENT_DASHBOARD_GUIDE.md` è la source of truth del contratto JSON usato dagli agenti.
